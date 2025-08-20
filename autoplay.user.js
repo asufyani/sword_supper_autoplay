@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Supper Autoplay
 // @namespace    http://tampermonkey.net/
-// @version      0.0.1
+// @version      0.0.2
 // @description  try to take over the world!
 // @author       u/Thats_a_movie (github.com/asufyani)
 // @match        https://*.devvit.net/index.html*
