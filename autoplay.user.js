@@ -10,6 +10,8 @@
 // @require https://git.io/waitForKeyElements.js
 // @grant unsafeWindow
 // @grant        GM_addStyle
+// @downloadURL  https://github.com/asufyani/sword_supper_autoplay/raw/refs/heads/main/autoplay.user.js
+// @updateURL    https://github.com/asufyani/sword_supper_autoplay/raw/refs/heads/main/autoplay.user.js
 // ==/UserScript==
 
 (function () {
